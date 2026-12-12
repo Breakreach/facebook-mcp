@@ -1,0 +1,54 @@
+{
+  "name": "@breakreach/facebook-mcp",
+  "version": "0.2.0",
+  "description": "Facebook MCP server: post and schedule on a Facebook Page, read comments and reply, answer Messenger conversations, pull post insights, from Claude, ChatGPT or Cursor.",
+  "keywords": [
+    "facebook mcp",
+    "facebook mcp server",
+    "mcp server",
+    "model context protocol",
+    "facebook api",
+    "post to facebook page",
+    "schedule facebook posts",
+    "claude",
+    "chatgpt",
+    "cursor"
+  ],
+  "homepage": "https://github.com/Breakreach/facebook-mcp",
+  "bugs": "https://github.com/Breakreach/facebook-mcp/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Breakreach/facebook-mcp.git"
+  },
+  "license": "MIT",
+  "author": "Breakreach (https://www.breakreach.com)",
+  "type": "module",
+  "bin": {
+    "facebook-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "mcpName": "com.breakreach/facebook-mcp",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc",
+    "smoke": "node scripts/smoke.mjs",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0"
+  }
+}
